@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Pier | Band</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER (stesso di index, con Band attiva) -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">NP</span>
+          <span class="logo-text">North Pier</span>
+        </a>
+
+        <nav class="nav-desktop">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="band.html" class="nav-link active">Band</a>
+          <a href="music.html" class="nav-link">Music</a>
+          <a href="tour.html" class="nav-link">Tour</a>
+          <a href="newsletter.html" class="nav-link nav-cta">Newsletter</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">NP</span>
+        <span class="logo-text">North Pier</span>
+      </a>
+      <button class="close-btn" id="close-menu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="band.html" class="mobile-link">Band</a>
+      <a href="music.html" class="mobile-link">Music</a>
+      <a href="tour.html" class="mobile-link">Tour</a>
+      <a href="newsletter.html" class="mobile-link mobile-link-cta">Newsletter</a>
+    </nav>
+  </div>
+
+  <!-- HERO BAND -->
+  <section class="hero hero-band">
+    <div class="container">
+      <div class="hero-band-content">
+        <p class="hero-label">Four brothers from Newcastle</p>
+        <h1>We grew up sharing one guitar.</h1>
+        <p class="hero-subtitle hero-subtitle-wide">
+          A few streets from the river Tyne. Pub gigs, late-night drives, fights outside chip shops. 
+          Now we're four on stage, still too loud for the neighbours.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND MEMBERS -->
+  <section class="band-section">
+    <div class="container">
+      <div class="band-grid">
+
+        <!-- Jack - Vocals / Guitar -->
+        <article class="member-card">
+          <div class="member-image-wrap">
+            <img src="Immagini/Jack.jpg" alt="Jack - Lead vocals and rhythm guitar" class="member-image">
+          </div>
+          <div class="member-info">
+            <p class="member-role">Vocals / Guitar</p>
+            <h2 class="member-name">Jack</h2>
+            <p class="member-bio">
+              The voice that cuts through smoke and beer. Writes lyrics about missed trains and 
+              girls who leave at 2am. Drinks tea, not coffee.
+            </p>
+          </div>
+        </article>
+
+        <!-- Tom - Lead Guitar -->
+        <article class="member-card">
+          <div class="member-image-wrap">
+            <img src="Immagini/Tom.jpg" alt="Tom - Lead guitar" class="member-image">
+          </div>
+          <div class="member-info">
+            <p class="member-role">Lead Guitar</p>
+            <h2 class="member-name">Tom</h2>
+            <p class="member-bio">
+              Plays solos that make ears bleed. Broke three amps this year. 
+              Swears it's always the venue's wiring, never his pedalboard.
+            </p>
+          </div>
+        </article>
+
+        <!-- Mike - Bass -->
+        <article class="member-card">
+          <div class="member-image-wrap">
+            <img src="Immagini/Mike.jpg" alt="Mike - Bass" class="member-image">
+          </div>
+          <div class="member-info">
+            <p class="member-role">Bass</p>
+            <h2 class="member-name">Mike</h2>
+            <p class="member-bio">
+              Keeps the low end rumbling. Says very little, but every bassline is an opinion. 
+              Communicates mostly through nods and raised eyebrows.
+            </p>
+          </div>
+        </article>
+
+        <!-- Liam - Drums -->
+        <article class="member-card">
+          <div class="member-image-wrap">
+            <img src="Immagini/Liam.jpg" alt="Liam - Drums" class="member-image">
+          </div>
+          <div class="member-info">
+            <p class="member-role">Drums</p>
+            <h2 class="member-name">Liam</h2>
+            <p class="member-bio">
+              Breaks sticks like they're matchsticks. The oldest, the loudest, 
+              and the reason the neighbours know every setlist by heart.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 North Pier. Four brothers from Newcastle, UK.</p>
+      <p class="footer-note">Fictional band website created for portfolio purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

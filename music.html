@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Pier | Music</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">NP</span>
+          <span class="logo-text">North Pier</span>
+        </a>
+
+        <nav class="nav-desktop">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="band.html" class="nav-link">Band</a>
+          <a href="music.html" class="nav-link active">Music</a>
+          <a href="tour.html" class="nav-link">Tour</a>
+          <a href="newsletter.html" class="nav-link nav-cta">Newsletter</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">NP</span>
+        <span class="logo-text">North Pier</span>
+      </a>
+      <button class="close-btn" id="close-menu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="band.html" class="mobile-link">Band</a>
+      <a href="music.html" class="mobile-link">Music</a>
+      <a href="tour.html" class="mobile-link">Tour</a>
+      <a href="newsletter.html" class="mobile-link mobile-link-cta">Newsletter</a>
+    </nav>
+  </div>
+
+  <!-- HERO MUSIC -->
+  <section class="hero hero-music">
+    <div class="container">
+      <div class="hero-music-content">
+        <p class="hero-label">Music</p>
+        <h1>No ballads. No fillers.</h1>
+        <p class="hero-subtitle hero-subtitle-wide">
+          Songs built for crowded rooms, sticky floors and sore throats the morning after.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCOGRAPHY -->
+  <section class="music-section">
+    <div class="container">
+      <div class="release-grid">
+
+        <!-- ALBUM -->
+        <article class="release-card">
+          <div class="release-cover-wrap">
+            <img src="Immagini/midnightriver.jpg" alt="Midnight River album cover" class="release-cover">
+          </div>
+          <div class="release-info">
+            <p class="release-type">Album · 2025</p>
+            <h2 class="release-title">Midnight River</h2>
+            <p class="release-description">
+              Ten tracks written somewhere between 2am arguments, long drives up north 
+              and the last pint before closing time.
+            </p>
+
+            <div class="platforms">
+              <span class="platform-label">Listen on</span>
+              <div class="platform-badges">
+                <span class="badge">Spotify</span>
+                <span class="badge">Apple Music</span>
+                <span class="badge">YouTube</span>
+              </div>
+            </div>
+
+            <ol class="tracklist">
+              <li><span class="track-title">Northbound</span><span class="track-time">3:28</span></li>
+              <li><span class="track-title">Sticky Floors</span><span class="track-time">3:54</span></li>
+              <li><span class="track-title">Last Train Home</span><span class="track-time">4:02</span></li>
+              <li><span class="track-title">Midnight River</span><span class="track-time">3:36</span></li>
+              <li><span class="track-title">Cold Neon</span><span class="track-time">3:11</span></li>
+              <li><span class="track-title">Fights Outside Chip Shops</span><span class="track-time">4:10</span></li>
+              <li><span class="track-title">Postcards from Nowhere</span><span class="track-time">3:22</span></li>
+              <li><span class="track-title">Four Brothers</span><span class="track-time">3:47</span></li>
+              <li><span class="track-title">No Background Music</span><span class="track-time">2:58</span></li>
+              <li><span class="track-title">Turn It Louder</span><span class="track-time">4:05</span></li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- EP -->
+        <article class="release-card release-card-ep">
+          <div class="release-cover-wrap">
+            <img src="Immagini/smallrooms.jpg" alt="Small Rooms EP cover" class="release-cover">
+          </div>
+          <div class="release-info">
+            <p class="release-type">EP · 2024</p>
+            <h2 class="release-title">Small Rooms</h2>
+            <p class="release-description">
+              Four songs recorded live in tiny venues, before anyone knew the lyrics.
+            </p>
+
+            <div class="platforms">
+              <span class="platform-label">Listen on</span>
+              <div class="platform-badges">
+                <span class="badge">Bandcamp</span>
+                <span class="badge">Spotify</span>
+              </div>
+            </div>
+
+            <ol class="tracklist">
+              <li><span class="track-title">City Lights</span><span class="track-time">3:15</span></li>
+              <li><span class="track-title">Cheap Cigarettes</span><span class="track-time">2:59</span></li>
+              <li><span class="track-title">Small Rooms</span><span class="track-time">3:33</span></li>
+              <li><span class="track-title">Mates & Mistakes</span><span class="track-time">3:41</span></li>
+            </ol>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 North Pier. Four brothers from Newcastle, UK.</p>
+      <p class="footer-note">Fictional band website created for portfolio purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

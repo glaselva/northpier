@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Pier | Newsletter</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">NP</span>
+          <span class="logo-text">North Pier</span>
+        </a>
+
+        <nav class="nav-desktop">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="band.html" class="nav-link">Band</a>
+          <a href="music.html" class="nav-link">Music</a>
+          <a href="tour.html" class="nav-link">Tour</a>
+          <a href="newsletter.html" class="nav-link nav-cta">Newsletter</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">NP</span>
+        <span class="logo-text">North Pier</span>
+      </a>
+      <button class="close-btn" id="close-menu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="band.html" class="mobile-link">Band</a>
+      <a href="music.html" class="mobile-link">Music</a>
+      <a href="tour.html" class="mobile-link">Tour</a>
+      <a href="newsletter.html" class="mobile-link mobile-link-cta">Newsletter</a>
+    </nav>
+  </div>
+
+  <!-- HERO NEWSLETTER -->
+  <section class="hero hero-newsletter">
+    <div class="container">
+      <div class="hero-newsletter-content">
+        <p class="hero-label">Newsletter & Contact</p>
+        <h1>Stay in the van with us.</h1>
+        <p class="hero-subtitle hero-subtitle-wide">
+          Get the earliest tour dates, new tracks and the stories we don’t post anywhere else.
+          No spam, no suits – just four brothers on the road.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER + CONTACT -->
+  <section class="newsletter-section">
+    <div class="container newsletter-grid">
+      
+      <!-- Newsletter form -->
+      <div class="newsletter-card">
+        <h2 class="newsletter-title">Join the newsletter</h2>
+        <p class="newsletter-text">
+          Be the first to hear about new shows, releases and last‑minute secret gigs. 
+          We’ll only write when there’s something worth shouting about.
+        </p>
+
+        <form class="newsletter-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email<span class="required">*</span></label>
+            <input id="email" type="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="country">Country</label>
+            <input id="country" type="text" placeholder="Where are you listening from?">
+          </div>
+
+          <div class="form-group form-group-inline">
+            <input id="consent" type="checkbox" required>
+            <label for="consent" class="consent-label">
+              I agree to receive emails from North Pier.
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary newsletter-submit">
+            Sign me up
+          </button>
+
+          <p class="form-note">
+            This is a fictional band and form. No data is actually collected.
+          </p>
+        </form>
+      </div>
+
+      <!-- Contact / Booking -->
+      <div class="contact-card">
+        <h2 class="newsletter-title">Booking & contact</h2>
+        <p class="newsletter-text">
+          For bookings, press and everything else that needs more than three chords and a chorus.
+        </p>
+
+        <div class="contact-block">
+          <p class="contact-label">Booking</p>
+          <p class="contact-value">booking@northpierband.com</p>
+        </div>
+
+        <div class="contact-block">
+          <p class="contact-label">Press</p>
+          <p class="contact-value">press@northpierband.com</p>
+        </div>
+
+        <div class="contact-block">
+          <p class="contact-label">Management</p>
+          <p class="contact-value">management@northpierband.com</p>
+        </div>
+
+        <p class="contact-small">
+          All contacts are fictional and part of this portfolio project.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 North Pier. Four brothers from Newcastle, UK.</p>
+      <p class="footer-note">Fictional band website created for portfolio purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

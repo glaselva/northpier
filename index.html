@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Pier | Official Site</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">NP</span>
+          <span class="logo-text">North Pier</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="nav-desktop">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="band.html" class="nav-link">Band</a>
+          <a href="music.html" class="nav-link">Music</a>
+          <a href="tour.html" class="nav-link">Tour</a>
+          <a href="newsletter.html" class="nav-link nav-cta">Newsletter</a>
+        </nav>
+
+        <!-- Burger Mobile -->
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">NP</span>
+        <span class="logo-text">North Pier</span>
+      </a>
+      <button class="close-btn" id="close-menu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="band.html" class="mobile-link">Band</a>
+      <a href="music.html" class="mobile-link">Music</a>
+      <a href="tour.html" class="mobile-link">Tour</a>
+      <a href="newsletter.html" class="mobile-link mobile-link-cta">Newsletter</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="hero-label">Brit Rock from Newcastle</p>
+          <h1>Four brothers. Loud guitars. No filters.</h1>
+          <p class="hero-subtitle">
+            North Pier brings brit rock back to sticky floors, small rooms,
+            and shouted choruses late at night.
+          </p>
+          <div class="hero-buttons">
+            <a href="music.html" class="btn btn-primary">Listen to the latest single</a>
+            <a href="tour.html" class="btn btn-ghost">See European Tour Dates</a>
+          </div>
+          <div class="hero-tags">
+            <span class="tag tag-red">European Winter Tour 2025</span>
+            <span class="tag">9 cities • 1 loud van • no background music</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image">
+            <img src="Immagini/band.jpg" alt="North Pier live on stage">
+            <div class="hero-image-overlay">
+              <p class="image-label">Live in Europe</p>
+              <h2>North Pier</h2>
+              <p class="image-text">Turn it up. Then a bit louder.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="highlights">
+    <div class="container">
+      <div class="highlights-grid">
+        
+        <article class="highlight-card">
+          <h3>New Single · Out Now</h3>
+          <p>
+            No ballads. No fillers. Just tracks built for crowded rooms and sore throats
+            the morning after.
+          </p>
+          <a href="music.html" class="card-link">Play it loud →</a>
+        </article>
+
+        <article class="highlight-card">
+          <h3>European Winter Tour 2025</h3>
+          <p>
+            Nine nights across Europe. Too many coffees, one setlist that gets louder every show.
+          </p>
+          <a href="tour.html" class="card-link">See all dates →</a>
+        </article>
+
+        <article class="highlight-card">
+          <h3>Stay in the van</h3>
+          <p>
+            Get the earliest tour dates, new tracks and the stories we don't post anywhere else.
+          </p>
+          <a href="newsletter.html" class="card-link">Join the newsletter →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER CTA -->
+  <section class="footer-cta">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-text">
+          <h2>Turn the volume up.</h2>
+          <p>Bring your mates, we'll handle the rest. See you somewhere between Newcastle and Vienna.</p>
+        </div>
+        <a href="tour.html" class="btn btn-primary">Grab your ticket</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 North Pier. Four brothers from Newcastle, UK.</p>
+      <p class="footer-note">Fictional band website created for portfolio purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
